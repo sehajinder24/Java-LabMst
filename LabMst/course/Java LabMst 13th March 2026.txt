@@ -1,0 +1,64 @@
+create folder com.course
+
+create four files
+model
+service
+exception
+main
+
+com.course
+|-model
+|-service
+|-exception
+|-main
+
+
+Design online course enrollment system
+students can enroll in a course
+system stores the records in a file
+
+1. Model
+two classes
+Course-
+	courseId
+	CourseName
+	MaxSeats
+	EnrolledStudents
+
+Student-
+	StudentId
+	StudentName
+
+Methods-
+	Constructors
+	Getters/setters
+	Output Methods
+
+
+2. Service
+CourseService-
+	Addcourse(course c)
+	enrollStudent(int courseId,Student s)
+	viewCourses()
+store in courses.txt use buffered
+
+3.Exception
+	exceptions-
+	courseFull
+	CourseNotFound
+
+
+4.Main
+	add Courses
+	Enroll
+	Display Course Details
+	Handles Exception
+
+extra
+	Duplicate Enrollment Check
+	Course Capcaity Rule
+
+
+	
+	
+
