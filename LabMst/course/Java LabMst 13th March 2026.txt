@@ -1,3 +1,13 @@
+File Structure
+
+
+com.course
+|-model
+|-service
+|-exception
+|-main
+
+
 create folder com.course
 
 create four files
@@ -6,11 +16,6 @@ service
 exception
 main
 
-com.course
-|-model
-|-service
-|-exception
-|-main
 
 
 Design online course enrollment system
